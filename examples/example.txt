@@ -1,0 +1,30 @@
+Example: a small cafe break-even calculation
+============================================
+
+Monthly fixed costs (rent, salaries, bills): EUR 2,500
+Selling price per coffee: EUR 4.50
+Variable cost per coffee (beans, milk, cup, card fees): EUR 1.80
+Target profit: EUR 1,000
+Expected sales: 1,200 coffees per month
+
+Command:
+python3 break_even_calculator.py --fixed-costs 2500 --price 4.50 --variable-cost 1.80 --target-profit 1000 --expected-units 1200
+
+Output:
+Break-even analysis
+-------------------
+Fixed costs:            EUR 2,500.00
+Selling price per unit: EUR 4.50
+Variable cost per unit: EUR 1.80
+Contribution per unit:  EUR 2.70
+Contribution margin:    60.0%
+Break-even units:       926
+Break-even revenue:     EUR 4,167.00
+Units for EUR 1,000.00 profit: 1,297
+At 1,200 units: Profit of EUR 740.00
+Margin of safety:       22.8%
+
+Reading the result:
+- The cafe must sell 926 coffees a month to cover its fixed costs.
+- It needs 1,297 coffees a month to clear EUR 1,000 profit.
+- At 1,200 coffees it makes EUR 740 profit, with a 22.8% margin of safety.
